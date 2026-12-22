@@ -1,0 +1,54 @@
+# QUESTIONS TEMPLATE - customer questions with the correct answer (our "exam")
+#
+# HOW TO USE
+#   1. Copy this file to data/ and rename it (example: data/my_questions.txt)
+#   2. Write real customer questions. Keep typos, slang and mixed English: do NOT fix them.
+#   3. After the arrow, write a SHORT LABEL for the chunk that should answer.
+#      Use the same labels everywhere:  samsung, tecno, delivery, payment, hours, returns, order
+#      (make your own label for each product or topic you added)
+#   4. For questions the seller should NOT answer (greetings, off-topic), write:  none
+#
+# FORMAT (one per line):   question  ->  label
+#
+# RULES
+#   - Write 5 or more different ways to ask about EACH topic.
+#   - Include short questions ("samsung?") and long ones.
+#   - Include questions with no product name ("angahe?") and label them  vague
+#   - Never put customer names or phone numbers in this file.
+#   - When you are done, about 1 in 5 lines will be kept as a hidden exam.
+
+# ---------- PRODUCT QUESTIONS ----------
+Samsung igura angahe?  ->  samsung
+bwira igiciro cya samsung  ->  samsung
+samsung ifite kamera ingana ite  ->  samsung
+techno spark ni angahe  ->  tecno
+tecno ifite batiri ikomeye?  ->  tecno
+[your product question]  ->  [label]
+[your product question]  ->  [label]
+
+# ---------- DELIVERY QUESTIONS ----------
+mwohereza muri kigali?  ->  delivery
+delivery ikorwa gt  ->  delivery
+wayohereza ryari  ->  delivery
+[your delivery question]  ->  [label]
+
+# ---------- PAYMENT QUESTIONS ----------
+nakishyura gute  ->  payment
+mwemera momo?  ->  payment
+[your payment question]  ->  [label]
+
+# ---------- HOURS / LOCATION QUESTIONS ----------
+mukora ku cyumweru?  ->  hours
+mukora ryari  ->  hours
+[your hours question]  ->  [label]
+
+# ---------- VAGUE QUESTIONS (no product named) ----------
+ufite iki  ->  vague
+angahe  ->  vague
+[your vague question]  ->  vague
+
+# ---------- QUESTIONS THE SELLER SHOULD NOT ANSWER ----------
+hello  ->  none
+amakuru  ->  none
+ikirere cyifashe gute uyu munsi  ->  none
+[your off-topic question]  ->  none

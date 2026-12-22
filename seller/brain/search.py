@@ -31,11 +31,21 @@ def search(question, chunks, top_k=2):
     return scored[:top_k]
 
 
+def best_matches(question, chunks, min_score=4, closeness=0.85):
+    """Return the best chunk, plus any chunk that scores almost as high (a near-tie).
+    Returns an empty list if nothing matches well enough."""
+    results = search(question, chunks, top_k=len(chunks))
+    top_score = results[0][0]
+    if top_score < min_score:
+        return []
+    return [i for score, i, _ in results if score >= top_score * closeness]
+
+
 if __name__ == "__main__":
     chunks = load_chunks(Path(__file__).parent.parent / "data" / "products.txt")
     questions = [
         "Samsung igura angahe?",
-        "Mwohereza muri Kigali ni angahe?",
+        "kohereza muri Kigali ni angahe?",
         "Nakwishyura nte?",
         "Mukora ku cyumweru?",
     ]

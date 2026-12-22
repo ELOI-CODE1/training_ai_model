@@ -1,6 +1,6 @@
 """Ask the seller questions. Type a question, press Enter, get the best matching chunk."""
 from brain.memory import load_memory
-from brain.search import search
+from brain.search import best_matches
 
 chunks = [item["text"] for item in load_memory()]
 if not chunks:
@@ -14,8 +14,13 @@ while True:
         break
     if not question:
         continue
-    score, i, _ = search(question, chunks, top_k=1)[0]
-    if score < 4:
+    matches = best_matches(question, chunks)
+    if not matches:
         print("Seller: Mbabarira, sinabyumvise. (Sorry, I did not understand.)\n")
+    elif len(matches) == 1:
+        print(f"Seller: {chunks[matches[0]]}\n")
     else:
-        print(f"Seller: {chunks[i]}\n")
+        print("Seller: Ndabona hari ibisubizo birenze kimwe: (I found more than one possible answer:)")
+        for i in matches:
+            print(f"  - {chunks[i]}")
+        print()

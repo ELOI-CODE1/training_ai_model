@@ -1,0 +1,32 @@
+# FACTS TEMPLATE - what the seller knows about your business
+#
+# HOW TO USE
+#   1. Copy this file to data/ and rename it (example: data/my_shop.txt)
+#   2. Replace everything in [BRACKETS] with your real information
+#   3. Delete these instruction lines (the ones that start with #)
+#   4. Teach the seller:   py learn.py data/my_shop.txt
+#
+# RULES
+#   - ONE topic per paragraph.
+#   - Put a BLANK LINE between paragraphs (that is how the seller cuts chunks).
+#   - Write the way your customers talk. English words are fine (delivery, momo).
+#   - Put the full price with the currency. Double-check every number.
+#   - Add the other words people use for the same thing (see "Amagambo" line).
+
+# ---------- PRODUCT (copy this block once per product) ----------
+[Product type] [Product name]. Igiciro: [price] RWF. Ifite [feature 1] na [feature 2]. Iraboneka mu mabara [colors]. Garanti y'amezi [number]. Amagambo: [other names customers use, e.g. phone, telefone, simu].
+
+# ---------- DELIVERY ----------
+Ibyoherezwa: Twohereza ibicuruzwa [where] mu [how long]. Kohereza [place 1] ni [price] RWF. Kohereza [place 2] bifata [days] kandi bigura [price] RWF. Amagambo: delivery, kohereza, gutanga, kugeza.
+
+# ---------- PAYMENT ----------
+Uburyo bwo kwishyura: Wishyura ukoresheje [MTN Mobile Money / Airtel Money / cash]. [Any rule, e.g. pay on delivery in Kigali]. Amagambo: payment, momo, kwishyura, amafaranga.
+
+# ---------- OPENING HOURS AND LOCATION ----------
+Amasaha y'akazi: Dukora kuva [day] kugeza [day], guhera [time] kugeza [time]. [Day] turafunze. Aho turi: [address or area]. Amagambo: hours, gufungura, aho muherereye, location.
+
+# ---------- RETURNS / WARRANTY (optional) ----------
+Garanti no gusubiza: [What happens if the product is broken or the customer changes their mind]. Amagambo: return, garanti, gusubiza, guhindura.
+
+# ---------- HOW TO ORDER (optional) ----------
+Uko utumiza: [Steps: call, WhatsApp number, or visit]. Telefone: [number]. Amagambo: order, gutumiza, kugura.

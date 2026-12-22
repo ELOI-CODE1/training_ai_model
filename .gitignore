@@ -1,3 +1,10 @@
 .venv/
 __pycache__/
 *.pyc 
+
+# Private business data: real prices, customer questions, and what the seller remembers
+seller/data/*
+seller/storage/*
+# keep the folders themselves in git
+!seller/data/.gitkeep
+!seller/storage/.gitkeep

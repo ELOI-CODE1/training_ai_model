@@ -1,0 +1,17 @@
+"""Step 1: read a text file and cut it into chunks (one chunk per paragraph)."""
+from pathlib import Path
+
+
+def load_chunks(path):
+    text = Path(path).read_text(encoding="utf-8")
+    # A blank line separates paragraphs. Each paragraph becomes one chunk.
+    parts = text.split("\n\n")
+    chunks = [p.strip() for p in parts if p.strip()]
+    return chunks
+
+
+if __name__ == "__main__":
+    chunks = load_chunks(Path(__file__).parent / "products.txt")
+    print(f"Number of chunks: {len(chunks)}\n")
+    for i, c in enumerate(chunks):
+        print(f"[{i}] {c}\n")

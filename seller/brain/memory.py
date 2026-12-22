@@ -2,9 +2,10 @@
 import json
 from pathlib import Path
 
-from chunker import load_chunks
+from brain.chunker import load_chunks
 
-MEMORY_FILE = Path(__file__).parent / "memory.json"
+STORAGE_DIR = Path(__file__).parent.parent / "storage"
+MEMORY_FILE = STORAGE_DIR / "memory.json"
 
 
 def load_memory():
@@ -14,6 +15,7 @@ def load_memory():
 
 
 def save_memory(items):
+    STORAGE_DIR.mkdir(exist_ok=True)
     MEMORY_FILE.write_text(json.dumps(items, ensure_ascii=False, indent=2), encoding="utf-8")
 
 

@@ -2,7 +2,7 @@
 import re
 from pathlib import Path
 
-from chunker import load_chunks
+from brain.chunker import load_chunks
 
 
 def words(text):
@@ -32,7 +32,7 @@ def search(question, chunks, top_k=2):
 
 
 if __name__ == "__main__":
-    chunks = load_chunks(Path(__file__).parent / "products.txt")
+    chunks = load_chunks(Path(__file__).parent.parent / "data" / "products.txt")
     questions = [
         "Samsung igura angahe?",
         "Mwohereza muri Kigali ni angahe?",

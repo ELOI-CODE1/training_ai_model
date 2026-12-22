@@ -1,10 +1,10 @@
 """Ask the seller questions. Type a question, press Enter, get the best matching chunk."""
-from memory import load_memory
-from search import search
+from brain.memory import load_memory
+from brain.search import search
 
 chunks = [item["text"] for item in load_memory()]
 if not chunks:
-    print("The seller's memory is empty. Teach it first:  py learn.py products.txt")
+    print("The seller's memory is empty. Teach it first:  py learn.py data/products.txt")
     raise SystemExit
 print(f"Remembering {len(chunks)} chunks. Type a question (or 'q' to quit).\n")
 

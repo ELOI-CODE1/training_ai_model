@@ -11,7 +11,7 @@ def load_chunks(path):
 
 
 if __name__ == "__main__":
-    chunks = load_chunks(Path(__file__).parent / "products.txt")
+    chunks = load_chunks(Path(__file__).parent.parent / "data" / "products.txt")
     print(f"Number of chunks: {len(chunks)}\n")
     for i, c in enumerate(chunks):
         print(f"[{i}] {c}\n")

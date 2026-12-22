@@ -1,7 +1,7 @@
-"""Teach the seller a file:   py learn.py products.txt"""
+"""Teach the seller a file:   py learn.py data/products.txt"""
 import sys
 
-from memory import learn_file
+from brain.memory import learn_file
 
 if len(sys.argv) < 2:
     print("Usage: py learn.py <file.txt>")
